@@ -1,6 +1,6 @@
 name: ci-runner-infra
 
-# Builds ghcr.io/whi-hq/ci-runner-infra: upstream actions-runner plus Python 3.12 with
+# Builds ghcr.io/whi-hq/ci-runner-infra: upstream actions-runner plus a standalone CPython with
 # ansible-core and ansible-lint, yq, shellcheck, gitleaks, gnupg and PowerShell 7, at the pins
 # in ci-runner-infra/versions.env. All the logic is in ci-runner-infra/build.sh, which a local
 # run calls too; this file only decides when to build and whether to push.
